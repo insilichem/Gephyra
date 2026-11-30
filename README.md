@@ -409,7 +409,7 @@ Spots occupied in at least `--min_occupancy` (0.2) of the frames are reported.
 | `--shell_cutoff` | `3.5` | Oxygen-to-heavy-atom distance (Å) defining a shell contact. |
 | `--stride` | `1` | Analyse every Nth frame. Residence times are counted in analysed frames. |
 | `--align` | `auto` | Superposition atoms (`auto`: protein Cα). Use the ligand residue (e.g. `"resname LIG"`) when the ligand moves within its pocket and its own hydration pattern is what matters. `--no_align` keeps trajectory coordinates. |
-| `--site_radius` | `1.0` | Radius (Å) within which a water occupies a spot. |
+| `--site_radius` | `1.0` | How close a water must be to a site centre to count as occupying it. |
 | `--min_occupancy` | `0.2` | Report spots occupied at least this fraction of the time. |
 | `--output` | `hydration_sites.json` | Sites with the analysed system; input for `visualize --mode sites`. |
 | `--csv` | — | Table: position, occupancy, enrichment, residence, shell, main contact. |

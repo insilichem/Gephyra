@@ -156,7 +156,7 @@ SECTIONS = {
             ("max_shell", "Max shell", "choice", ("1", "2", "3"), "1 = waters within hydrogen-bond distance of the root; 2 and 3 add the waters hydrogen-bonded to the previous shell."),
             ("shell_cutoff", "Shell cutoff (Å)", "text", None, "Oxygen-to-heavy-atom distance that defines a shell contact (3.5 Å: hydrogen-bond distance)."),
             ("stride", "Stride", "text", None, "Analyse every Nth frame."),
-            ("site_radius", "Site radius (Å)", "text", None, "A water occupies a spot when its oxygen is within this distance of it."),
+            ("site_radius", "Site radius (Å)", "text", None, "How close a water must be to a site centre to count as occupying it."),
             ("min_occupancy", "Min occupancy", "text", None, "Report spots occupied in at least this fraction of the frames (0-1). Bulk water gives about 0.13 for 1 Å."),
             ("align", "Superpose on", "text", None, "'auto' = protein C-alpha atoms, so spots are fixed in the binding site. Use the ligand residue (e.g. resname LIG) if the ligand moves within the pocket and its own hydration is what matters."),
         ]),

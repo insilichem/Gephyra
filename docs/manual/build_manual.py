@@ -414,7 +414,7 @@ def story():
                  ["Root selection", "Where the shells start: an atom (e.g. a ligand oxygen) or a whole residue.", "required"],
                  ["Max shell", "How many hydrogen-bond shells to include (1, 2 or 3).", "1"],
                  ["Shell cutoff", "Oxygen-to-heavy-atom distance that defines a shell contact, in angstrom.", "3.5"],
-                 ["Site radius", "A water occupies a spot when its oxygen is within this distance of it.", "1.0"],
+                 ["Site radius", "How close a water must be to a site centre to count as occupying it.", "1.0"],
                  ["Min occupancy", "Report spots occupied in at least this fraction of the frames.", "0.2"],
                  ["Superpose on", "auto = protein C-alpha atoms. Use the ligand residue if the ligand moves within the "
                   "pocket and its own hydration is what matters.", "auto"],

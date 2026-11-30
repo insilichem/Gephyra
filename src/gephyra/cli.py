@@ -159,7 +159,7 @@ def build_parser():
              "Pass the ligand residue (e.g. 'resname LIG') to follow a ligand that moves within its pocket.")
     hyd_parser.add_argument("--no_align", action="store_true", help="Do not superpose frames.")
     hyd_parser.add_argument("--site_radius", type=_positive_float, default=1.0,
-        help="A water occupies a spot when its oxygen is within this distance (A) of the spot. Default 1.0.")
+        help="How close a water must be to a site centre to count as occupying it. Default 1.0.")
     hyd_parser.add_argument("--min_occupancy", type=float, default=0.2,
         help="Report spots occupied in at least this fraction of the analysed frames. Default 0.2 "
              "(bulk water gives about 0.13 for a 1 A radius).")
